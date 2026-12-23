@@ -1,0 +1,22 @@
+node_modules/
+dist/
+build/
+.env
+.env.*
+*.local
+
+# never commit data exports or the raw archive
+*.sqlite
+*.sqlite-*
+data/
+unified.json
+uploads/
+*-export.json
+ladder-journal-export.json
+ibex-*.json
+
+# os / editor
+.DS_Store
+.idea/
+.vscode/
+*.log

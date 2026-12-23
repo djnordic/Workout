@@ -1,0 +1,12 @@
+{
+  "name": "@mig/api",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "src/server.ts",
+  "dependencies": {
+    "@mig/core": "*",
+    "@mig/db": "*",
+    "@mig/sources": "*",
+    "fastify": "^5.0.0"
+  }
+}
