@@ -66,7 +66,9 @@ export class BaselineStack extends Stack {
 
     const db = new rds.DatabaseInstance(this, "Postgres", {
       engine: rds.DatabaseInstanceEngine.postgres({
-        version: rds.PostgresEngineVersion.VER_16_4,
+        // Major version only, so RDS picks the current default minor. Pinning a
+        // specific minor breaks when AWS retires it.
+        version: rds.PostgresEngineVersion.of("16", "16"),
       }),
       instanceType: ec2.InstanceType.of(
         ec2.InstanceClass.BURSTABLE4_GRAVITON,
