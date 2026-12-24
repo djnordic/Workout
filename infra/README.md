@@ -9,7 +9,7 @@ from the old Lightsail instance.
 | Resource | Purpose |
 | --- | --- |
 | VPC (no NAT) | Network for the database; public + isolated subnets, no costly NAT gateways |
-| RDS PostgreSQL 16 | The database of record (db.t4g.micro, 20 GB, encrypted, 7-day backups) |
+| RDS PostgreSQL 16 | The database of record (db.t4g.micro, 20 GB, encrypted; automated backups off on the Free Tier, nightly S3 dump instead) |
 | S3 bucket | Raw source payloads and nightly DB dumps (private, versioned, encrypted) |
 | Secrets Manager | DB admin credentials (auto-generated) plus one empty secret per source |
 

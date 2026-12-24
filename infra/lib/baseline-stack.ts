@@ -80,7 +80,9 @@ export class BaselineStack extends Stack {
       maxAllocatedStorage: 100,
       storageEncrypted: true,
       multiAz: false,
-      backupRetention: Duration.days(7),
+      // Automated backups off: the Free Tier plan caps retention. The nightly S3
+      // dump is the backup for now; raise this to 7 days after upgrading the plan.
+      backupRetention: Duration.days(0),
       deletionProtection: false, // flip to true once real data is loaded
       publiclyAccessible: false,
       removalPolicy: RemovalPolicy.SNAPSHOT,
