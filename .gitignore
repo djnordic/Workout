@@ -20,3 +20,8 @@ ibex-*.json
 .idea/
 .vscode/
 *.log
+
+# cdk
+infra/cdk.out/
+cdk.out/
+*.d.ts
